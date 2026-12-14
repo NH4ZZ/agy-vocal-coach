@@ -1,0 +1,27 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local user configs, scratch artifacts & large media/model files
+config.json
+models/
+*.ckpt
+*.onnx
+*.pth
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.mp4
+*.mkv
+numba_cache/
+output/
+scratch/
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

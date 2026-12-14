@@ -1,0 +1,9 @@
+# Recommended install via uv for GPU acceleration:
+#   uv tool install --python 3.12 "audio-separator[gpu]" --torch-backend=auto --with librosa --with soundfile --with scipy --with numpy
+#
+# Or install directly into an existing CUDA PyTorch environment:
+audio-separator>=0.28.0
+librosa>=0.10.2
+soundfile>=0.12.1
+numpy>=1.26.0
+scipy>=1.11.0
